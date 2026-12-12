@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
-  "requestFramePermissions": [],
+  "name": "LokMitra AI",
+  "description": "One Voice. Every Opportunity. A multilingual, voice-first AI companion for small businesses, agricultural market intelligence, work and income management, practical skill learning, and local discovery.",
+  "requestFramePermissions": ["microphone", "geolocation"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
